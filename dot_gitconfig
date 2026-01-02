@@ -1,0 +1,13 @@
+[user]
+	name = B-OngYS
+	email = benedict.ongys@gmail.com
+[init]
+	defaultBranch = main
+[core]
+	editor = nvim
+[credential "https://github.com"]
+	helper = 
+	helper = !/home/ben_ongys/.local/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/home/ben_ongys/.local/bin/gh auth git-credential
